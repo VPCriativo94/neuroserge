@@ -1,8 +1,12 @@
+# Security headers for every path (Cloudflare Pages _headers format).
+# The CSP below is the page's own CSP (script-src, object-src, base-uri, form-action), copied by blindar.js; frame-ancestors only works in a header.
 /*
+  Content-Security-Policy: script-src 'self' 'sha256-VmNFmC+eDWI10zut3289fJMhhQ4Sdb1M+0p/LqWg/xw=' 'sha256-tpX/niaVbD2fp63zo76QCtjK8SlFKzIkTur8UII/nFQ=' 'sha256-hnztyAJ3koWnpDUjJT36hFAW0qTGVE8wBS49O+y9zes=' https://flow-tracking-cdn-production.up.railway.app https://cdn.jsdelivr.net https://cdn.plyr.io https://www.googletagmanager.com https://static.cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://*.clickbank.net; frame-ancestors 'none'
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Keep the default *.pages.dev address out of search engines.
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
