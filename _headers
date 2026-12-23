@@ -7,10 +7,6 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-# Optimized images: the content hash is in the file name.
-/fl/*
-  Cache-Control: public, max-age=31556952, immutable
-
 # Keep the default *.pages.dev address out of search engines.
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
